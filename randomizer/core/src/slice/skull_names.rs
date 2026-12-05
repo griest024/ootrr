@@ -141,7 +141,7 @@ mod tests {
         assert_eq!(t.spots.iter().filter(|s| s.grade == Grade::Release).count(), 32);
         assert_eq!(t.spots.iter().filter(|s| s.grade == Grade::Lean).count(), 11);
         assert_eq!(t.spots.iter().filter(|s| s.grade == Grade::Tour).count(), 5);
-        assert_eq!(t.rules.len(), 8);
+        assert_eq!(t.rules.len(), 4);
         let one: &str = "{\"format\":1,\"spots\":[{\"hash\":\"1\",\"name\":\"A\",\"grade\":\"release\"},{\"hash\":\"1\",\"name\":\"B\",\"grade\":\"lean\"}],\"rules\":[]}";
         assert!(parse_names(one).is_err());
         assert!(parse_names("{\"format\":1,\"spots\":[{\"hash\":\"x\",\"name\":\"A\",\"grade\":\"release\"}],\"rules\":[]}").is_err());
