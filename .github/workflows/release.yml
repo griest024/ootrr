@@ -1,4 +1,4 @@
-name: release
+name: Release 0.9.1
 
 on:
   push:
